@@ -1,0 +1,68 @@
+body
+{
+    margin:0;
+}
+.navbar
+{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:10px;
+}
+.navbar ul
+{
+    list-style-type: none;
+    display:flex;
+    gap:25px;
+    font-size: 1.5em;
+    justify-content: right;
+    margin: 3px;
+}
+.navbar a
+{
+    background-color: hsla(180, 95%, 40%, 0.808);
+    color: hsla(0, 0%, 100%, 0.74);
+    text-decoration: none;
+    border:1px solid hsla(0, 5%, 35%, 0.582);
+    border-radius:8px;
+    padding: 5px 10px;
+    display:inline-block; 
+}
+.navbar a:hover
+{
+    background-color: hsla(180, 95%, 40%, 0.589);
+}
+.name
+{
+    text-align:left;
+}
+.hero
+{
+    min-height:80vh;
+    background-image:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("images/p1 (1).jpg");
+    display: flex;
+    flex-direction: column;     
+    justify-content: center;    
+    align-items: center;        
+    text-align: center;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+#quote
+{
+    font-size:2em;
+    background-color:hsla(189, 73%, 54%, 0.651);
+    padding:10px 20px;
+    border-radius:10px;
+    border:1px solid hsla(0, 3%, 21%, 0.829);
+    text-decoration: none;
+    color:white;
+    margin-top: 20px;
+}
+#quote:hover
+{
+    background-color:hsla(189, 52%, 32%, 0.651);
+    cursor: pointer;
+}
